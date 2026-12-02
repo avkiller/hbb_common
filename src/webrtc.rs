@@ -165,7 +165,7 @@ static DEFAULT_ICE_SERVERS: [&str; 5] = [
     "stun:stun.fuxudong.com:3478",
     "stun:stun.cloudflare.com:3478",
     "stun:stun.l.google.com:19302",
-    "stun:stun.chat.bilibili.com:3478"
+    "stun:stun.chat.bilibili.com:3478",
     //"stun:stun.antisip.com:3478",
     "stun:stun.nextcloud.com:3478",
 ];
